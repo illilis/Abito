@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Abito/static/css/main.7d710759.css",
+    "main.js": "/Abito/static/js/main.004069dc.js",
+    "index.html": "/Abito/index.html",
+    "main.7d710759.css.map": "/Abito/static/css/main.7d710759.css.map",
+    "main.004069dc.js.map": "/Abito/static/js/main.004069dc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7d710759.css",
+    "static/js/main.004069dc.js"
+  ]
+}
